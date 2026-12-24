@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Frade Imóveis</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="claude:search" content="Site da Frade Imóveis, imobiliária de Minha Casa Minha Vida em João Pessoa. A capa é a foto real da fachada, que anoitece e acende as luzes conforme a página rola. A pessoa busca no catálogo por bairro, preço e quartos, vê fotos, guarda favoritos, simula a parcela pela renda, acha o escritório e marca visita pelo WhatsApp.">
+<meta name="description" content="Apartamentos e casas pelo Minha Casa Minha Vida em João Pessoa (PB). Fotos, preços, simulação da parcela e visita pelo WhatsApp. CRECI 1422-J.">
+<meta property="og:title" content="Frade Imóveis">
+<meta property="og:description" content="Saia do aluguel. Entre na sua casa.">
+<meta property="og:image" content="https://fradeimob.github.io/site-demo/img/capa.jpg">
+<meta name="theme-color" content="#2A66AE">
+<link rel="icon" href="img/icone.png">
+<link rel="preload" as="font" type="font/woff2" href="fontes/j600.woff2" crossorigin>
+<link rel="preload" as="image" href="img/ceu-p.jpg" media="(max-width:760px)"><link rel="preload" as="image" href="img/ceu.jpg" media="(min-width:761px)">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"RealEstateAgent","name":"Frade Imóveis","telephone":"+55 83 98769-9382","address":{"@type":"PostalAddress","streetAddress":"Rua Rosa Lima dos Santos, 384","addressLocality":"João Pessoa","addressRegion":"PB","addressCountry":"BR"},"foundingDate":"2016","areaServed":"João Pessoa","sameAs":["https://www.instagram.com/fradeimoveis.pb/"]}</script>
+<style>
+@font-face{font-family:Jost;src:url(fontes/j600.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:Jost;src:url(fontes/j500.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Figtree;src:url(fontes/f400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Figtree;src:url(fontes/f500.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Figtree;src:url(fontes/f600.woff2) format("woff2");font-weight:600;font-display:swap}
+:root{color-scheme:light;--noite:#04131F;--azul:#022C45;--tx:#22394A;--tx2:#566B7A;--lar:#E65100;--li:#D5DDE3;--nev:#EEF2F5;--wa:#178243;--m:clamp(20px,5vw,72px);--ti:Jost,"Century Gothic",Futura,sans-serif;--r:4px}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:70px;-webkit-text-size-adjust:100%}
+body{margin:0;font:400 17px/1.6 Figtree,system-ui,sans-serif;color:var(--tx);background:#fff;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ul,ol,figure{margin:0}img{display:block;max-width:100%;height:auto}a{color:inherit}button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;padding:0}
+.w{max-width:1360px;margin-inline:auto;padding-inline:var(--m)}
+h1,h2{font-family:var(--ti);font-weight:600;letter-spacing:-.025em;text-wrap:balance}
+h2{font-size:clamp(33px,4vw,58px);line-height:1.06;color:var(--azul)}
+h3{font:600 19px/1.3 Figtree,sans-serif;color:var(--azul)}
+.ic{width:21px;height:21px;flex:none}
+.bt{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 28px;border-radius:var(--r);font-weight:600;font-size:17px;line-height:1.2;text-decoration:none;text-align:center;transition:background .2s,color .2s,box-shadow .2s}
+.bt svg{width:21px;height:21px;flex:none}
+.b1{background:var(--lar);color:#fff}.b1:hover{background:#C94600}
+.b2{background:var(--azul);color:#fff}.b2:hover{background:#0B4163}
+.b3{box-shadow:inset 0 0 0 1.5px var(--azul);color:var(--azul)}.b3:hover{background:var(--azul);color:#fff}
+.b4{background:#fff;color:var(--azul)}.b4:hover{background:#FFE3CF}
+:focus-visible{outline:3px solid #FF7A1A;outline-offset:3px}
+
+/* menu */
+.topo{position:fixed;inset:0 0 auto;z-index:20;color:#fff;padding-top:env(safe-area-inset-top)}
+.topo .w{height:84px;display:flex;align-items:center;gap:34px}
+.topo .lg{position:relative;display:block;width:138px;height:42px;flex:none}.topo .lg img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:left}.topo .lg .az{opacity:0}
+.topo nav{margin-left:auto;display:flex;gap:32px}.topo nav a{font-weight:500;font-size:16.5px;text-decoration:none;padding:10px 0;background:linear-gradient(currentColor,currentColor) 0 calc(100% - 7px)/0 1.5px no-repeat;transition:background-size .25s}.topo nav a:hover{background-size:100% 1.5px}
+.topo .bt{min-height:46px;padding:0 20px;font-size:16px;background:#fff;color:var(--azul)}
+.fav-b{position:relative;width:44px;height:44px;display:grid;place-items:center}.fav-b svg{width:24px;height:24px;fill:none}.fav-b b{position:absolute;right:0;top:1px;min-width:19px;height:19px;border-radius:10px;background:var(--lar);color:#fff;font:600 12px/19px Figtree;text-align:center;padding:0 5px}.fav-b b:empty{display:none}
+.topo.s .w{height:70px}.topo.s.n{background:var(--noite);box-shadow:0 1px 0 rgba(255,255,255,.16)}
+.topo.s:not(.n){background:#fff;color:var(--azul);box-shadow:0 1px 0 var(--li)}.topo.s:not(.n) .az{opacity:1}.topo.s:not(.n) .br{opacity:0}.topo.s:not(.n) .bt{background:var(--azul);color:#fff}
+
+/* capa */
+.hero{position:relative;height:190vh;height:190svh;background:var(--noite)}
+.cena{position:sticky;top:0;height:100vh;height:100svh;min-height:520px;overflow:hidden;background:#2A66AE;--p:0;--n:0}
+.ceu,.nt,.fim{position:absolute;inset:0}
+.ceu{background:url(img/ceu.jpg) 0 0/100% 100% no-repeat;will-change:transform}
+.nt{background:linear-gradient(#020B14 0,#062137 50%,#153450 84%,#2E4458);opacity:var(--p)}
+.loja{position:absolute;left:50%;top:0;will-change:transform;transform-origin:50% 0}
+.loja img{width:100%;height:100%;max-width:none}.loja picture+picture img{position:absolute;inset:0;opacity:var(--n)}
+.loja::before,.loja::after{content:"";position:absolute;left:0;right:0;top:99.6%;height:60%;background:url(img/chao.webp) 0 0/100% 100%}.loja::after{background-image:url(img/chao-n.webp);opacity:var(--n)}
+.fim{top:auto;height:26%;background:linear-gradient(transparent,var(--noite));opacity:var(--n);pointer-events:none}
+.tt{position:absolute;inset:0 0 auto;padding:calc(84px + 3.4vh) var(--m) 0;text-align:center;color:#fff}
+.tt h1{font-size:clamp(40px,min(6.5vw,11.2vh),112px);line-height:1;letter-spacing:-.035em}
+.tt h1 span{display:block}
+.tt p{font-weight:500;font-size:clamp(17px,1.45vw,21px);line-height:1.45;margin-top:16px}
+.dez{display:none}
+.busca{position:absolute;left:50%;bottom:34px;transform:translateX(-50%);width:min(1140px,calc(100% - 2*var(--m)));background:#fff;border-radius:6px;display:grid;grid-template-columns:repeat(4,1fr) auto;align-items:stretch;padding:10px;box-shadow:0 26px 60px -22px rgba(3,14,24,.7)}
+.cp{position:relative;padding:11px 10px 9px 20px;border-right:1px solid var(--li)}.cp:nth-of-type(4){border-right:0}
+.cp label{display:block;font-weight:500;font-size:14px;line-height:1.3;color:var(--tx2)}
+select{appearance:none;width:100%;border:0;background:transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23022C45' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") right 6px center/18px no-repeat;font:600 18px/1.3 Figtree,sans-serif;color:var(--azul);padding:4px 30px 4px 0;cursor:pointer;text-overflow:ellipsis;border-radius:2px}
+.busca .bt{min-height:64px;padding:0 26px;min-width:214px;font-variant-numeric:tabular-nums}
+
+/* primeiro lugar */
+.um{background:var(--noite);color:#fff;padding:74px 0 82px}
+.um h2{color:#fff;display:flex;align-items:center;gap:clamp(16px,2.6vw,40px);font-size:clamp(33px,5.6vw,86px);line-height:1;letter-spacing:-.03em;text-wrap:initial}
+.um h2 b{font-weight:600;font-size:2.72em;line-height:.74;letter-spacing:-.06em;color:var(--lar);padding-right:.04em}
+.um ul{list-style:none;padding:26px 0 0;margin-top:62px;border-top:1px solid rgba(255,255,255,.2);display:grid;grid-template-columns:repeat(3,1fr);gap:16px 30px;font:500 clamp(19px,1.9vw,26px)/1.3 var(--ti)}
+.um li:nth-child(2){text-align:center}.um li:nth-child(3){text-align:right}
+
+/* imóveis */
+.imv{background:#fff;padding:112px 0 120px}
+.imv .cab{display:flex;justify-content:space-between;align-items:end;gap:20px 40px;flex-wrap:wrap}
+.nImv{color:var(--tx2);font-size:18px;margin-top:12px}.nImv:empty{display:none}
+.ord{position:relative;display:flex;align-items:center;gap:10px;border-bottom:1.5px solid var(--azul);padding:6px 0}.ord label{color:var(--tx2);flex:none}.ord select{font-size:17px;width:190px;flex:1}
+.fil{display:flex;gap:30px;margin:38px 0 34px;overflow-x:auto;scrollbar-width:none;border-bottom:1px solid var(--li)}
+.fil button{flex:none;min-height:50px;font-weight:500;font-size:17px;color:var(--tx2);border-bottom:3px solid transparent;margin-bottom:-1px;transition:color .2s,border-color .2s}.fil button:hover{color:var(--azul)}.fil button[aria-pressed=true]{color:var(--azul);border-color:var(--lar)}
+.act{display:flex;flex-wrap:wrap;gap:8px}.act:not(:empty){margin-top:16px}.act button{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 12px 0 16px;border-radius:var(--r);background:var(--azul);color:#fff;font-weight:500;font-size:16px}.act svg{width:15px;height:15px}
+.gr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:52px 30px}
+.cd{position:relative;display:flex;flex-direction:column}
+.f{position:relative;overflow:hidden;border-radius:var(--r);background:var(--nev);aspect-ratio:4/3}
+.fs{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;cursor:pointer}.fs img{flex:none;width:100%;height:100%;object-fit:cover;scroll-snap-align:start;scroll-snap-stop:always}
+.f:not(.placa)::after{content:"";position:absolute;inset:0;border:10px solid var(--lar);border-bottom:0;pointer-events:none;clip-path:inset(100% 0 0 0);transition:clip-path .38s cubic-bezier(.3,.7,.2,1);z-index:2}
+/* sem foto: a placa da loja com o nome do bairro */
+.placa{background:linear-gradient(180deg,#0B3653,#022C45 62%);cursor:pointer;display:flex;flex-direction:column;justify-content:center;padding:26px 30px;color:#fff}
+.placa::before{content:"";position:absolute;inset:0;border:solid var(--lar);border-width:12px 12px 0;pointer-events:none}
+.placa b{font:600 clamp(28px,2.7vw,40px)/1.02 var(--ti);letter-spacing:-.025em;text-wrap:balance;position:relative}
+.placa span{font:500 17px/1.3 var(--ti);margin-top:9px;color:#C5D4DE;position:relative}
+.sel{position:absolute;left:0;bottom:0;background:#fff;color:var(--azul);padding:8px 16px 4px 0;font-weight:600;font-size:15px;line-height:1.3;border-radius:0 4px 0 0;z-index:3}
+.hb{position:absolute;right:10px;top:10px;width:44px;height:44px;border-radius:50%;background:rgba(4,19,31,.46);color:#fff;display:grid;place-items:center;z-index:4;transition:background .2s}.hb svg{width:21px;height:21px;fill:none}.hb:hover{background:var(--azul)}.hb[aria-pressed=true]{background:var(--lar)}.hb[aria-pressed=true] svg{fill:currentColor}
+.hb.pl{right:22px;top:22px}
+.pt{position:absolute;left:0;right:0;bottom:12px;display:flex;gap:6px;justify-content:center;pointer-events:none;z-index:1}.pt i{width:7px;height:7px;border-radius:50%;background:#fff;opacity:.55;box-shadow:0 0 3px rgba(4,19,31,.5);transition:opacity .2s}.pt i.on{opacity:1}
+.sf{position:absolute;top:50%;translate:0 -50%;width:42px;height:42px;border-radius:50%;background:#fff;color:var(--azul);display:none;place-items:center;z-index:3}.sf.e{left:18px;scale:-1 1}.sf.d{right:18px}
+@media(hover:hover){.cd:hover .f::after{clip-path:inset(0)}.cd:hover .sf{display:grid}}
+.pr{font:600 27px/1.15 Figtree,sans-serif;letter-spacing:-.02em;color:var(--azul);margin-top:18px;font-variant-numeric:tabular-nums}.pr small{display:block;font:500 14.5px/1.3 Figtree;letter-spacing:0;color:var(--tx2)}
+.cd h3{margin-top:5px;font-size:18px;font-weight:500}.cd h3 a{text-decoration:none}.cd h3 a:hover{text-decoration:underline;text-underline-offset:4px}
+.esp{display:flex;flex-wrap:wrap;gap:3px 18px;color:var(--tx2);font-size:16px;margin-top:8px}.esp:empty{display:none}.esp span{display:inline-flex;gap:7px;align-items:center}.esp svg{width:19px;height:19px}
+.cd.g{grid-column:span 2;grid-row:span 2}.cd.g .f{flex:1;aspect-ratio:auto;min-height:420px}.cd.g .pr{font-size:40px}.cd.g h3{font-size:23px}.cd.g .esp{font-size:17.5px}
+.mais{display:flex;flex-direction:column;align-items:center;gap:14px;margin-top:64px}.mais .bt{min-width:280px}.mais span{color:var(--tx2);font-size:16px}
+.nada{padding:64px 24px;border-radius:var(--r);background:var(--nev);text-align:center;grid-column:1/-1}.nada h3{font:600 30px/1.15 var(--ti);letter-spacing:-.02em;margin-bottom:26px}
+.av{color:var(--tx2);font-size:15px;margin-top:44px;text-align:center}
+
+/* bairros */
+.bai{background:var(--nev);padding:112px 0}
+.bai .w{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:40px 84px}.bai h2{grid-column:1/-1}
+.bl{list-style:none;padding:0}.bl button{width:100%;display:flex;align-items:center;gap:20px;text-align:left;padding:16px 0;border-top:1px solid #C6D0D7;color:var(--azul)}.bl li:last-child button{border-bottom:1px solid #C6D0D7}
+.bl b{font:600 clamp(22px,2.2vw,31px)/1.1 var(--ti);letter-spacing:-.02em;transition:color .2s}.bl b i{letter-spacing:0;margin-top:5px;font:400 15px/1.3 Figtree,sans-serif}.bl span{margin-left:auto;text-align:right;white-space:nowrap;font-weight:600;line-height:1.35;font-variant-numeric:tabular-nums}
+.bl i{display:block;font-style:normal;font-weight:400;font-size:15px;color:var(--tx2)}
+.bf{position:relative;align-self:stretch;min-height:520px}.bf img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:var(--r);opacity:0;transition:opacity .4s}.bf img.on{opacity:1}
+@media(min-width:861px){.bl .mini{display:none}.bl button.on b{color:var(--lar)}}
+.mini{object-fit:cover;border-radius:3px;flex:none}i.mini{display:grid;place-items:center;background:var(--azul);color:#fff}i.mini svg{width:40%;max-width:28px;height:auto;aspect-ratio:1}
+
+/* simulação */
+.simu{background:var(--azul);color:#fff;padding:120px 0}
+.simu .w{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:60px 100px;align-items:center}
+.simu h2{color:#fff}
+.rv{display:flex;align-items:baseline;gap:12px;margin-top:46px}.rv output{font:600 clamp(48px,5.4vw,78px)/1 var(--ti);letter-spacing:-.035em}
+input[type=range]{appearance:none;display:block;width:100%;height:44px;background:transparent;margin:18px 0 0;cursor:pointer;--v:25%}
+input[type=range]::-webkit-slider-runnable-track{height:4px;border-radius:4px;background:linear-gradient(90deg,var(--lar) var(--v),rgba(255,255,255,.25) var(--v))}
+input[type=range]::-moz-range-track{height:4px;border-radius:4px;background:linear-gradient(90deg,var(--lar) var(--v),rgba(255,255,255,.25) var(--v))}
+input[type=range]::-webkit-slider-thumb{appearance:none;width:34px;height:34px;border-radius:50%;background:#fff;border:9px solid var(--lar);margin-top:-15px}
+input[type=range]::-moz-range-thumb{box-sizing:border-box;width:34px;height:34px;border-radius:50%;background:#fff;border:9px solid var(--lar)}
+.lim{display:flex;justify-content:space-between;color:#A9BCC9;font-size:15px}
+.ops{margin-top:34px;border:0;padding:0}.ops legend{padding:0;font-weight:500;color:#C2D0DA;margin-bottom:12px}.ops div{display:flex;flex-wrap:wrap;gap:10px}
+.ops button{min-height:48px;padding:0 19px;border-radius:var(--r);box-shadow:inset 0 0 0 1px rgba(255,255,255,.34);font-weight:500;font-size:16.5px;transition:background .2s,color .2s}.ops button:hover{box-shadow:inset 0 0 0 1.5px #fff}.ops [aria-pressed=true]{background:#fff;color:var(--azul)}
+.cx{background:#fff;color:var(--tx);border-radius:var(--r);padding:44px;position:relative}.cx::before{content:"";position:absolute;inset:-14px -14px 0;border:14px solid var(--lar);border-bottom:0;pointer-events:none;border-radius:4px 4px 0 0}
+.cx .r1{color:var(--tx2);font-size:18px}.cx .r2{font:600 clamp(44px,4.7vw,66px)/1.05 var(--ti);color:var(--azul);letter-spacing:-.035em;margin:4px 0 10px}.cx .r3{color:var(--tx2);font-size:16px}
+.alvo{display:flex;gap:14px;align-items:center;margin-top:24px;padding-top:22px;border-top:1px solid var(--li);line-height:1.35}.alvo .mini{width:84px;height:64px}.alvo b{display:block;color:var(--azul);font-weight:600}.alvo button{margin-left:auto;width:44px;height:44px;display:grid;place-items:center;color:var(--tx2)}
+.cx label{display:block;font-weight:500;color:var(--tx2);margin-top:28px;font-size:15.5px}.cx input{width:100%;height:46px;border:0;border-bottom:1.5px solid var(--azul);border-radius:0;padding:0;font:500 20px Figtree,sans-serif;color:var(--azul);background:none}.cx input:focus{outline:0;border-color:var(--lar)}
+.cx .bt{width:100%;margin-top:28px}
+
+/* caminho */
+.cam{padding:116px 0 112px}
+.pss{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,1fr);margin-top:60px;counter-reset:p}
+.pss li{counter-increment:p;position:relative;padding:34px 34px 0 0}.pss li::before{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:var(--azul)}.pss li::after{content:"";position:absolute;left:0;top:-7px;width:16px;height:16px;border-radius:50%;background:var(--azul)}
+.pss li:last-child::after,.pss li:last-child::before{background:var(--lar)}
+.pss h3{font:600 24px/1.2 var(--ti);letter-spacing:-.015em}.pss p{color:var(--tx2);margin-top:8px;max-width:17em}
+
+/* clientes */
+.cli{padding:0 0 120px}.cab2{display:flex;justify-content:space-between;align-items:end;gap:24px 40px;flex-wrap:wrap}
+.cl3{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:44px}.cl3 img{width:100%;aspect-ratio:710/630;object-fit:cover;border-radius:var(--r)}
+
+/* onde fica */
+.ond{background:var(--nev);padding:112px 0 120px}
+.ed{display:flex;align-items:center;gap:20px 40px;flex-wrap:wrap}.ed address{font-style:normal;font-size:19px;line-height:1.45;color:var(--azul)}.ed address b{display:block;font-weight:600}
+.ed div{display:flex;gap:10px}.ed .bt{min-height:52px;padding:0 22px}
+.ft3{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px 26px;margin-top:44px}
+.ft3 figure{display:flex;flex-direction:column}.ft3 img{width:100%;object-fit:cover;border-radius:var(--r)}
+.ft3 .a{grid-area:1/1/3/3}.ft3 .a img{flex:1;height:0;min-height:0;object-position:84% 50%}.ft3 .b{grid-area:1/3/2/5}.ft3 .b img{aspect-ratio:2.25/1}.ft3 .c img{aspect-ratio:4/3}
+.ft3 figcaption{font-weight:500;color:var(--azul);margin-top:11px;line-height:1.35}
+.vis{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:30px 60px;align-items:center;background:#fff;border-radius:var(--r);padding:44px;margin-top:56px}
+.vis h3{font:600 clamp(26px,2.5vw,36px)/1.1 var(--ti);letter-spacing:-.02em}
+.dias{display:grid;grid-template-columns:repeat(6,1fr);border:1px solid #BECAD2;border-radius:4px 4px 0 0;overflow:hidden}.dias button{padding:12px 0 10px;font-weight:500;font-size:15px;line-height:1.3;color:var(--tx2);border-left:1px solid var(--li);transition:background .2s}.dias button:first-child{border-left:0}.dias b{display:block;font:600 27px/1.15 var(--ti);color:var(--azul)}
+.per{display:grid;grid-template-columns:1fr 1fr;border:1px solid #BECAD2;border-top:0;border-radius:0 0 4px 4px;overflow:hidden}.per button{min-height:52px;font-weight:500;color:var(--azul)}.per button+button{border-left:1px solid var(--li)}
+.dias button:hover,.per button:hover{background:#F6F8FA}.dias [aria-pressed=true],.per [aria-pressed=true]{background:var(--azul)!important;color:#fff}.dias [aria-pressed=true] b{color:#fff}
+.vis .bt{width:100%;margin-top:14px}
+
+/* dúvidas e corretor */
+.duv{padding:116px 0}.duv .d2{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:30px 90px}
+details{border-top:1px solid var(--li)}details:last-child{border-bottom:1px solid var(--li)}
+summary{list-style:none;cursor:pointer;padding:24px 48px 24px 0;font-weight:500;font-size:20px;line-height:1.35;color:var(--azul);position:relative}summary::-webkit-details-marker{display:none}summary::after{content:"";position:absolute;right:8px;top:50%;width:11px;height:11px;border:solid var(--azul);border-width:0 2px 2px 0;translate:0 -70%;rotate:45deg;transition:rotate .25s,translate .25s}details[open] summary::after{rotate:225deg;translate:0 -20%}details p{padding:0 48px 26px 0;color:var(--tx2);max-width:38em}
+.trab{margin-top:84px;background:var(--nev);border-radius:var(--r);padding:34px 44px;display:flex;justify-content:space-between;align-items:center;gap:20px 40px;flex-wrap:wrap}.trab h3{font:600 clamp(24px,2.3vw,32px)/1.15 var(--ti);letter-spacing:-.02em}
+
+/* rodapé */
+footer{position:relative;background:#030E18;color:#A5B7C4;overflow:hidden}
+.fn{position:relative;background:linear-gradient(#04131F,#0B2A42 62%,#1D3A53);text-align:center;padding-top:104px;overflow:hidden}.fn p{font:600 clamp(42px,6.2vw,98px)/1 var(--ti);letter-spacing:-.035em;color:#fff}.fn .bt{margin:30px 0 0;position:relative;z-index:1}
+.fn img{width:100%;max-width:none;margin-top:46px;aspect-ratio:2400/1290;object-fit:cover;object-position:50% 0}
+.fl{display:flex;gap:14px 36px;flex-wrap:wrap;align-items:center;justify-content:space-between;padding-block:34px;font-size:16px}.fl a{text-decoration:none;padding:8px 0}.fl a:hover{color:#fff}.fl img{height:36px;width:auto}
+.barra{display:none}
+
+/* ficha e favoritos */
+dialog{border:0;padding:0;margin:auto;width:min(1240px,calc(100% - 48px));max-height:min(900px,calc(100dvh - 40px));border-radius:6px;overflow:hidden;color:var(--tx);background:#fff}
+dialog[open]{display:flex;flex-direction:column;animation:dlg .3s cubic-bezier(.2,.8,.2,1)}dialog::backdrop{background:rgba(3,14,24,.78)}@keyframes dlg{from{opacity:0;transform:translateY(24px)}}
+.fx{position:absolute;right:14px;top:14px;z-index:5;width:46px;height:46px;border-radius:50%;background:#fff;color:var(--azul);display:grid;place-items:center;box-shadow:0 2px 14px rgba(3,14,24,.2)}
+.rol{overflow-y:auto;overscroll-behavior:contain}
+.fic{display:grid;grid-template-columns:1.35fr 1fr}
+.gal{position:relative;background:var(--noite)}.trk{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;height:100%;min-height:min(620px,72dvh)}.trk>div{flex:none;width:100%;scroll-snap-align:start;position:relative}.trk img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.gal.placa{background:linear-gradient(180deg,#0B3653,#022C45 62%);cursor:default;padding:60px;min-height:min(560px,66dvh)}.gal.placa::before{border-width:22px 22px 0}.gal.placa b{font-size:clamp(38px,5vw,74px)}.gal.placa span{font-size:21px;margin-top:14px}.gal.placa .bt{align-self:flex-start;margin-top:34px}
+.ga{position:absolute;top:50%;translate:0 -50%;width:50px;height:50px;border-radius:50%;background:#fff;color:var(--azul);display:grid;place-items:center}.ga.e{left:16px;scale:-1 1}.ga.d{right:16px}
+.cont{position:absolute;left:18px;bottom:16px;color:#fff;font-weight:600;font-size:16px;text-shadow:0 1px 6px rgba(3,14,24,.8)}
+.inf{padding:44px 40px 34px;display:flex;flex-direction:column}.inf h2{font-size:34px;line-height:1.08;padding-right:48px}.inf .lo{color:var(--tx2);margin-top:10px}.inf .pr{font-size:36px;margin:22px 0 0}
+.nums{display:flex;margin:26px 0;border-block:1px solid var(--li)}.nums div{flex:1;padding:14px 10px 14px 16px;border-left:1px solid var(--li);font-size:15px;color:var(--tx2);line-height:1.35}.nums div:first-child{padding-left:0;border:0}.nums b{display:block;font:600 19px/1.3 Figtree;color:var(--azul)}
+.its{list-style:none;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:9px 18px;font-size:16.5px}.its li{border-bottom:1px solid var(--li);padding-bottom:8px}
+.ac{display:grid;gap:10px;margin-top:auto;padding-top:28px;background:#fff}.ac .l{display:grid;grid-template-columns:1fr 1fr;gap:10px}.ac .l .bt{padding:0 10px}
+.par{padding:40px 40px 48px}.par>h3{font:600 28px/1.1 var(--ti);letter-spacing:-.02em;margin-bottom:22px}.par .gr{gap:22px}.par .pr{font-size:21px;margin-top:13px}.par .esp,.par .hb,.par .sf,.par .pt{display:none!important}
+.par .placa{padding:20px 24px}.par .placa b{font-size:26px}
+.fvs{padding:40px}.fvs h2{font-size:36px;padding-right:56px}.fvs ul{list-style:none;padding:0;margin:24px 0 28px}.fvs li{display:flex;gap:18px;align-items:center;padding:14px 0;border-bottom:1px solid var(--li)}.fvs .mini{width:112px;height:82px}.fvs li button:first-of-type{text-align:left;flex:1;line-height:1.4}.fvs li b{display:block;color:var(--azul);font-weight:600;font-size:20px}.fvs b small{display:block;font:400 14.5px/1.3 Figtree;color:var(--tx2)}.fvs .tr{width:44px;height:44px;display:grid;place-items:center;color:var(--tx2)}
+#dFav{width:min(640px,calc(100% - 32px))}
+.msg{position:fixed;left:50%;bottom:96px;translate:-50% 0;z-index:60;background:var(--noite);color:#fff;border-radius:var(--r);padding:13px 22px;font-weight:500;opacity:0;pointer-events:none;transition:opacity .25s;white-space:nowrap}.msg.on{opacity:1}
+
+@media(max-width:1000px){
+.topo nav{display:none}.topo .fav-b{margin-left:auto}
+.busca{grid-template-columns:1fr 1fr}.cp:nth-of-type(2){border-right:0}.cp:nth-of-type(-n+2){border-bottom:1px solid var(--li)}.busca .bt{grid-column:1/-1;margin-top:8px}
+.gr{grid-template-columns:repeat(2,minmax(0,1fr))}.cd.g{grid-row:auto}.cd.g .f{min-height:0;aspect-ratio:16/10}
+.simu .w,.duv .d2,.vis{grid-template-columns:1fr}
+.pss{grid-template-columns:1fr 1fr;row-gap:50px}
+}
+@media(max-width:860px){
+.bai{padding:76px 0}.bai .w{grid-template-columns:1fr;gap:30px}.bf{display:none}.bl button{padding:13px 0;gap:14px}.bl b{font-size:21px}.bl .mini{width:78px;height:60px}.bl span{font-size:16px}.bl i{font-size:14px}
+dialog,#dFav{width:100%;max-width:100%;max-height:95dvh;margin:auto 0 0;border-radius:10px 10px 0 0}.fic{grid-template-columns:1fr}.trk{height:auto;min-height:0}.trk>div{aspect-ratio:4/3.3}.gal.placa{min-height:0;padding:52px 34px 40px}.gal.placa::before{border-width:14px 14px 0}.inf{padding:26px var(--m) 14px}.inf h2{padding:0;font-size:29px}.inf .pr{font-size:32px;margin-top:14px}.ga{display:none}.nums{margin:20px 0}.ac{position:sticky;bottom:0;padding:16px 0 12px;margin-top:10px}.par{padding:26px var(--m) 34px}.par .gr{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(-1*var(--m));padding-inline:var(--m);scroll-padding-inline:var(--m);scrollbar-width:none;gap:14px}.par .cd{flex:none;width:68%;scroll-snap-align:start}.par .cd .f{margin:0;border-radius:4px;aspect-ratio:4/3}.par .sel{padding-left:14px}.fvs{padding:30px var(--m)}
+.ft3{grid-template-columns:1fr 1fr;gap:20px 14px}.ft3 .a,.ft3 .b{grid-area:auto/1/auto/3}.ft3 .a img{height:auto;aspect-ratio:4/2.8;flex:none}.ft3 .b img{aspect-ratio:2/1}
+}
+@media(max-width:760px){
+body{font-size:16.5px}.bt{min-height:54px;padding:0 20px}
+.topo .w{height:68px;gap:14px}.topo.s .w{height:60px}html{scroll-padding-top:60px}.topo .bt{display:none}.topo .lg{width:118px;height:36px}
+.hero{height:180vh;height:180svh}.ceu{background-image:url(img/ceu-p.jpg)}
+.tt{padding-top:calc(72px + 2.6vh)}.tt h1{font-size:clamp(33px,10.7vw,60px);line-height:1.02}.tt p{margin-top:12px;font-size:17px;text-wrap:balance}
+.dez{display:block;position:absolute;left:0;right:0;top:18%;text-align:center;font:600 clamp(33px,10.2vw,58px)/1.04 var(--ti);letter-spacing:-.035em;color:#fff;opacity:var(--d,0)}
+.busca{bottom:calc(14px + env(safe-area-inset-bottom));padding:6px}.cp{padding:9px 8px 8px 12px}select{font-size:16.5px}.busca .bt{min-height:52px;margin-top:6px}
+.um{padding:46px 0 54px}.um h2{align-items:center;gap:16px;font-size:clamp(25px,7.6vw,42px);line-height:1.04}.um h2 b{font-size:3.1em}.um ul{grid-template-columns:1fr;margin-top:40px;padding-top:0;border:0;gap:0;font-size:19px}.um li,.um li:nth-child(n){text-align:left;padding:15px 0;border-top:1px solid rgba(255,255,255,.18)}
+.imv{padding:72px 0 80px}.simu{padding:78px 0 90px}.rv{margin-top:32px}.cx{padding:32px 24px 28px;margin-inline:10px}.cx::before{inset:-10px -10px 0;border-width:10px;border-bottom:0}.ops button{padding:0 16px;font-size:16px}
+.cam{padding:78px 0 74px}.cli{padding-bottom:78px}.ond{padding:76px 0 80px}.duv{padding:78px 0}
+.cl3{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;gap:12px;margin:28px calc(-1*var(--m)) 0;padding-inline:var(--m);scroll-padding-inline:var(--m)}.cl3 figure{flex:none;width:82%;scroll-snap-align:start}.cab2 .bt{width:100%}
+.ed{width:100%}.ed div{width:100%}.ed .bt{flex:1;padding:0 10px}.ft3{margin-top:30px}.vis{padding:28px 22px;margin-top:40px}
+.dias{grid-template-columns:repeat(3,1fr)}.dias button:nth-child(4){border-left:0}.dias button:nth-child(n+4){border-top:1px solid var(--li)}
+summary{font-size:18.5px;padding-block:21px}.trab{margin-top:52px;padding:28px 22px}.trab .bt{width:100%}
+.fn{padding-top:76px}.fn img{width:160%;margin:34px 0 0 -1%}.fl{flex-direction:column;align-items:flex-start;padding-bottom:calc(112px + env(safe-area-inset-bottom))}
+.barra{display:grid;grid-template-columns:1fr 1fr 1.3fr;position:fixed;inset:auto 0 0;z-index:15;background:#fff;box-shadow:0 -1px 0 var(--li);padding:8px 10px calc(8px + env(safe-area-inset-bottom));gap:6px;transform:translateY(110%);transition:transform .3s}.foi .barra{transform:none}.barra a{min-height:52px;border-radius:var(--r);display:flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;font-weight:600;font-size:16px;color:var(--azul)}.barra a:last-child{background:var(--wa);color:#fff}
+}
+@media(max-width:640px){.gr{grid-template-columns:1fr;gap:40px}.cd.g{grid-column:auto}.cd .f,.cd.g .f{aspect-ratio:4/3.3;margin-inline:calc(-1*var(--m));border-radius:0}.cd .f.placa{aspect-ratio:16/8.4;margin-inline:0;border-radius:var(--r)}.sel{padding-left:var(--m)}.placa .sel{padding-left:0}.cd.g .pr,.pr{font-size:28px}.cd.g h3,.cd h3{font-size:18.5px}.cd.g .esp{font-size:16.5px}.fil{margin:26px calc(-1*var(--m)) 26px;padding-inline:var(--m);gap:26px}.ord{width:100%}.ord select{width:100%}
+.pss{grid-template-columns:1fr;gap:0;margin-top:34px}.pss li{padding:0 0 30px 40px}.pss li::before{left:7px;right:auto;top:8px;bottom:-8px;height:auto;width:2px}.pss li::after{top:8px}.pss li:last-child{padding-bottom:0}.pss li:last-child::before{display:none}.pss h3{font-size:22px}.pss p{max-width:none}}
+@media(min-width:761px) and (max-height:640px){.tt p{display:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.hero{height:100vh;height:100svh;min-height:520px}}
+.f.placa .sel{position:absolute;margin:0;color:var(--azul);font:600 15px/1.3 Figtree,sans-serif;padding:8px 16px 6px 16px;left:0;bottom:0}
+.f.placa b{padding-right:44px}
+@media(max-width:860px){.bl b{min-width:0;flex:1}.bl span{flex:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 12 12 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.9-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></symbol>
+<symbol id="cor" viewBox="0 0 24 24"><path d="M12 20.3 4.6 13a4.9 4.9 0 0 1 0-7 4.9 4.9 0 0 1 6.9 0l.5.5.5-.5a4.9 4.9 0 0 1 6.9 7L12 20.3Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+<symbol id="sx" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="xis" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+<symbol id="chave" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="15.5" r="4.5"/><path d="m10.7 12.3 9.3-9.3M16 7l3 3M14 9l2 2"/></g></symbol>
+<symbol id="casa" viewBox="0 0 24 24"><path d="M4 11 12 4l8 7v9h-5v-6H9v6H4z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></symbol>
+<symbol id="conta" viewBox="0 0 24 24"><path d="M6 3h12v18H6zM9 7h6M9 12h.01M12 12h.01M15 12h.01M9 16h.01M12 16h.01M15 16h.01" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="cama" viewBox="0 0 24 24"><path d="M3 19v-6h18v6M3 16h18M5 13V7h14v6M9 13v-2.5h6V13" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+<symbol id="area" viewBox="0 0 24 24"><path d="M4 9V4h5M20 15v5h-5M4 4l6 6M20 20l-6-6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+<symbol id="lupa" viewBox="0 0 24 24"><path d="M10.5 17a6.5 6.5 0 1 0 0-13 6.5 6.5 0 0 0 0 13ZM15.5 15.5 21 21" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.1-7-11.500a7 7 0 0 1 14 0C19 14.900 12 21 12 21Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="9.500" r="2.400" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+</svg>
+
+<header class="topo" id="topo"><div class="w">
+<a class="lg" href="#inicio" aria-label="Frade Imóveis, início"><img class="br" src="img/logo.png" alt="Frade Imóveis" width="138" height="42"><img class="az" src="img/logo-azul.png" alt="" width="138" height="42"></a>
+<nav><a href="#imoveis">Imóveis</a><a href="#bairros">Bairros</a><a href="#simular">Simular</a><a href="#onde">Onde fica</a></nav>
+<button class="fav-b" id="favAbre" aria-label="Meus favoritos"><svg><use href="#cor"/></svg><b id="favN"></b></button>
+<a class="bt zap" data-m="Olá! Vim pelo site da Frade Imóveis e quero falar com um corretor.">Falar com corretor</a>
+</div></header>
+
+<main id="inicio">
+<section class="hero" id="hero"><div class="cena" id="cena">
+<div class="ceu" id="ceu"></div><div class="nt"></div>
+<div class="tt" id="tt"><h1><span>Saia do aluguel.</span><span>Entre na sua casa.</span></h1><p>Apartamentos e casas pelo Minha Casa Minha Vida em João Pessoa</p></div>
+<p class="dez" aria-hidden="true">Você conhece,<br>você confia.</p>
+<div class="loja" id="loja"><picture><source media="(max-width:760px)" srcset="img/dia-p.webp"><img src="img/dia.webp" alt="Fachada da Frade Imóveis em João Pessoa" width="2400" height="1728" fetchpriority="high"></picture><picture><source media="(max-width:760px)" srcset="img/noite-p.webp"><img src="img/noite.webp" alt="" width="2400" height="1728"></picture></div>
+<div class="fim"></div>
+<form class="busca" id="busca" aria-label="Buscar imóvel">
+<div class="cp"><label for="fTipo">Tipo</label><select id="fTipo"><option value="">Todos</option></select></div>
+<div class="cp"><label for="fBairro">Bairro</label><select id="fBairro"><option value="">Todos</option></select></div>
+<div class="cp"><label for="fMax">Valor até</label><select id="fMax"><option value="">Qualquer</option><option value="180000">R$ 180 mil</option><option value="200000">R$ 200 mil</option><option value="220000">R$ 220 mil</option><option value="250000">R$ 250 mil</option><option value="300000">R$ 300 mil</option><option value="400000">R$ 400 mil</option></select></div>
+<div class="cp"><label for="fQ">Quartos</label><select id="fQ"><option value="">Todos</option><option value="1">1 quarto</option><option value="2">2 quartos</option><option value="3">3 quartos</option></select></div>
+<button class="bt b1" id="bVer">Ver 51 imóveis</button></form>
+</div></section>
+
+<section class="um" id="um"><div class="w"><h2><b>1º</b><span>lugar em vendas<br>da Tenda</span></h2>
+<ul><li>Desde 2016</li><li>Natal e João Pessoa</li><li>CRECI 1422-J</li></ul></div></section>
+
+<section class="imv" id="imoveis"><div class="w">
+<div class="cab"><div><h2><span id="nTot">51</span> imóveis em João Pessoa e região</h2><p class="nImv" id="nImv" aria-live="polite"></p><div class="act" id="act"></div></div>
+<div class="ord"><label for="fOrd">Ordem</label><select id="fOrd"><option value="d">Destaques</option><option value="m">Menor preço</option><option value="M">Maior preço</option><option value="p">Prontos primeiro</option></select></div></div>
+<div class="fil" id="fil"></div>
+<div class="gr" id="gr"></div>
+<div class="mais" id="maisCx"><button class="bt b3" id="mais">Mostrar mais imóveis</button><span id="maisN"></span></div>
+<p class="av">Valores e disponibilidade podem mudar.</p>
+</div></section>
+
+<section class="bai" id="bairros"><div class="w"><h2>Onde você quer morar?</h2><ul class="bl" id="bl"></ul><div class="bf" id="bf" aria-hidden="true"></div></div></section>
+
+<section class="simu" id="simular"><div class="w">
+<div><h2>Quanto entra por mês na sua casa?</h2>
+<div class="rv"><output id="sR" for="sRg"></output></div>
+<input type="range" id="sRg" min="0" max="100" step="1" value="0" aria-label="Renda da família por mês"><div class="lim"><span id="sMin"></span><span id="sMax"></span></div>
+<fieldset class="ops" data-k="tipo"><legend>Como você recebe</legend><div></div></fieldset>
+<fieldset class="ops" data-k="fgts"><legend>Tem FGTS</legend><div></div></fieldset></div>
+<div class="cx"><p class="r1">Sua parcela pode chegar a</p><p class="r2" id="sP"></p><p class="r3">Estimativa com até 30% da renda da família. A Caixa confirma na análise de crédito, que é grátis.</p>
+<div id="sAlvo"></div><label for="sNome">Seu nome</label><input id="sNome" autocomplete="given-name" maxlength="60"><a class="bt b1" id="sWa" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Receber minha simulação</a></div>
+</div></section>
+
+<section class="cam" id="caminho"><div class="w"><h2>O caminho até a chave</h2>
+<ol class="pss">
+<li><h3>Análise de crédito</h3><p>Documentos pelo WhatsApp, resposta da Caixa.</p></li>
+<li><h3>Visita</h3><p>Os imóveis que cabem no crédito aprovado.</p></li>
+<li><h3>Reserva</h3><p>A unidade garantida no seu nome.</p></li>
+<li><h3>Contrato e chave</h3><p>Assinatura na Caixa e entrega do imóvel.</p></li>
+</ol></div></section>
+
+<section class="cli" id="clientes"><div class="w">
+<div class="cab2"><h2>Contrato assinado</h2><a class="bt b3" href="https://www.instagram.com/fradeimoveis.pb/" target="_blank" rel="noopener">Ver mais no Instagram</a></div>
+<div class="cl3">
+<figure><img src="img/cliente-1.jpg" alt="Família com o contrato da Caixa ao lado da corretora" width="710" height="630" loading="lazy"></figure>
+<figure><img src="img/cliente-2.jpg" alt="Cliente com o contrato assinado ao lado da corretora" width="710" height="630" loading="lazy"></figure>
+<figure><img src="img/cliente-3.jpg" alt="Clientes com o contrato assinado ao lado dos corretores" width="710" height="630" loading="lazy"></figure>
+</div></div></section>
+
+<section class="ond" id="onde"><div class="w">
+<div class="cab2"><h2>Onde fica a Frade</h2>
+<div class="ed"><address><b>Rua Rosa Lima dos Santos, 384</b>Bancários, João Pessoa</address><div><a class="bt b2" id="gMaps" href="https://www.google.com/maps/search/?api=1&amp;query=Frade+Im%C3%B3veis%2C+Rua+Rosa+Lima+dos+Santos%2C+384%2C+Jo%C3%A3o+Pessoa+-+PB" target="_blank" rel="noopener">Google Maps</a><a class="bt b3" id="gWaze" href="https://waze.com/ul?q=Rua%20Rosa%20Lima%20dos%20Santos%2C%20384%2C%20Jo%C3%A3o%20Pessoa&amp;navigate=yes" target="_blank" rel="noopener">Waze</a></div></div></div>
+<div class="ft3">
+<figure class="a"><img src="img/onde-1.jpg" alt="Frade Imóveis vista da esquina" width="1600" height="938" loading="lazy"><figcaption>Na esquina</figcaption></figure>
+<figure class="b"><img src="img/onde-4.jpg" alt="Rua Rosa Lima dos Santos, com a Frade Imóveis à direita" width="1600" height="901" loading="lazy"><figcaption>Rua Rosa Lima dos Santos</figcaption></figure>
+<figure class="c"><img src="img/onde-3.jpg" alt="Escola Wizard em frente à Frade Imóveis" width="900" height="675" loading="lazy"><figcaption>Em frente à Wizard</figcaption></figure>
+<figure class="c"><img src="img/onde-2.jpg" alt="Pizzaria D'la Petite ao lado da Frade Imóveis" width="900" height="675" loading="lazy"><figcaption>Ao lado da pizzaria D'la Petite</figcaption></figure>
+</div>
+<div class="vis" id="visita"><h3>Marque um horário no escritório</h3>
+<div><div class="dias" id="dias" role="group" aria-label="Dia da visita"></div><div class="per" id="per" role="group" aria-label="Período"></div>
+<a class="bt b1" id="vWa" target="_blank" rel="noopener"><svg><use href="#wa"/></svg><span></span></a></div></div>
+</div></section>
+
+<section class="duv" id="duvidas"><div class="w d2"><h2>Dúvidas</h2><div>
+<details><summary>A simulação tem custo?</summary><p>Não. A análise de crédito e a simulação são gratuitas e você só segue se quiser.</p></details>
+<details><summary>Sou autônomo. Consigo financiar?</summary><p>Consegue. Renda informal é aceita e o corretor orienta quais comprovantes usar, como extratos bancários.</p></details>
+<details><summary>Estou com o nome sujo. Posso comprar?</summary><p>Com restrição no CPF a Caixa não aprova o financiamento. Às vezes a pendência é pequena e dá para resolver antes, por isso vale conversar.</p></details>
+<details><summary>Posso juntar a renda com outra pessoa?</summary><p>Pode. Casais, parentes ou quem mora junto podem somar a renda para financiar um valor maior.</p></details>
+<details><summary>Quanto tempo demora para pegar a chave?</summary><p>Depende do imóvel: alguns estão prontos para morar e outros ainda em obra. O corretor mostra os dois e você escolhe.</p></details>
+</div></div>
+<div class="w"><div class="trab"><h3>É corretor? Venha para a Frade</h3><a class="bt b2 zap" data-m="Olá! Sou corretor e quero trabalhar na Frade Imóveis.">Enviar mensagem</a></div></div>
+</section>
+</main>
+
+<footer><div class="fn"><div class="w"><p>Pode entrar.</p><a class="bt b4 zap" data-m="Olá! Vim pelo site da Frade Imóveis e quero falar com um corretor."><svg><use href="#wa"/></svg>Falar com corretor</a></div><img src="img/noite.webp" alt="Fachada da Frade Imóveis à noite, com as luzes acesas" width="2400" height="1728" loading="lazy"></div>
+<div class="w fl"><img src="img/logo.png" alt="Frade Imóveis" width="118" height="36" loading="lazy"><a class="zap" data-m="Olá! Vim pelo site da Frade Imóveis.">(83) 98769-9382</a><a href="https://www.instagram.com/fradeimoveis.pb/" target="_blank" rel="noopener">@fradeimoveis.pb</a><span>Rua Rosa Lima dos Santos, 384, Bancários</span><span>CRECI 1422-J</span></div></footer>
+
+<nav class="barra" aria-label="Atalhos"><a href="#imoveis"><svg class="ic"><use href="#casa"/></svg>Imóveis</a><a href="#simular"><svg class="ic"><use href="#conta"/></svg>Simular</a><a class="zap" data-m="Olá! Vim pelo site da Frade Imóveis e quero falar com um corretor."><svg class="ic"><use href="#wa"/></svg>WhatsApp</a></nav>
+
+<dialog id="dImv" aria-label="Imóvel"><button class="fx" data-f aria-label="Fechar"><svg class="ic"><use href="#xis"/></svg></button><div class="rol" id="cImv"></div></dialog>
+<dialog id="dFav" aria-label="Favoritos"><button class="fx" data-f aria-label="Fechar"><svg class="ic"><use href="#xis"/></svg></button><div class="rol" id="cFav"></div></dialog>
+<div class="msg" id="msg" role="status"></div>
+
+<script src="site.js"></script>
+</body>
+</html>
